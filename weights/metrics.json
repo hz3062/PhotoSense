@@ -1,0 +1,60 @@
+{
+  "seed": 4995,
+  "rounds": 3,
+  "epochs": 50,
+  "counts": {
+    "train": 5400,
+    "val": 900,
+    "test": 1800
+  },
+  "zero": {
+    "mae": 0.10713611543178558,
+    "positive_mae": 0.5785350203514099,
+    "mixed_positive_mae": 0.580305814743042,
+    "single_dominant_accuracy": 0.1666666716337204,
+    "unmodified_flag_rate_at_0.30": 0.0,
+    "strong_detection_rate_at_0.30": 0.0,
+    "per_defect_positive_mae": {
+      "Defocus blur": 0.5995886921882629,
+      "Motion blur": 0.5751071572303772,
+      "Underexposure": 0.5726215839385986,
+      "Overexposure": 0.5680539608001709,
+      "Noise": 0.5801026225090027,
+      "Low contrast": 0.5771535038948059
+    }
+  },
+  "statistics": {
+    "mae": 0.04443560168147087,
+    "positive_mae": 0.11365050822496414,
+    "mixed_positive_mae": 0.12341642379760742,
+    "single_dominant_accuracy": 0.9291666746139526,
+    "unmodified_flag_rate_at_0.30": 0.11999999731779099,
+    "strong_detection_rate_at_0.30": 0.9906432628631592,
+    "per_defect_positive_mae": {
+      "Defocus blur": 0.10070638358592987,
+      "Motion blur": 0.18456818163394928,
+      "Underexposure": 0.09445465356111526,
+      "Overexposure": 0.17207619547843933,
+      "Noise": 0.04532775655388832,
+      "Low contrast": 0.10520906001329422
+    },
+    "epoch": 50
+  },
+  "fusion": {
+    "mae": 0.02771233767271042,
+    "positive_mae": 0.08656702190637589,
+    "mixed_positive_mae": 0.09283802658319473,
+    "single_dominant_accuracy": 0.9591666460037231,
+    "unmodified_flag_rate_at_0.30": 0.05999999865889549,
+    "strong_detection_rate_at_0.30": 0.9929824471473694,
+    "per_defect_positive_mae": {
+      "Defocus blur": 0.05054710805416107,
+      "Motion blur": 0.09753580391407013,
+      "Underexposure": 0.07992187142372131,
+      "Overexposure": 0.17854027450084686,
+      "Noise": 0.035513509064912796,
+      "Low contrast": 0.08903589844703674
+    },
+    "epoch": 45
+  }
+}
