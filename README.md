@@ -7,7 +7,7 @@ PhotoSense checks a single photograph for six quality problems or helps you choo
 | [![Single-photo analysis with an architecture prediction and score](screenshots/single.png)](screenshots/single.png) | [![Batch selection with a score cutoff and a ZIP download](screenshots/batch.png)](screenshots/batch.png) |
 
 **Project credits**  
-Haoxuan Zhong proposed subject-aware feedback and the two modes, and supplied examples from local testing. OpenAI’s ChatGPT/Codex generated the reference implementation and documentation, ran the training and evaluation scripts, and produced the included checkpoints and metrics. This repository is an AI-authored reference for study.
+Haoxuan Zhong proposed subject-aware feedback and the two modes, and supplied examples from local testing. 
 
 ## Quick start
 
